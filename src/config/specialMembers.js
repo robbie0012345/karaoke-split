@@ -2,6 +2,30 @@ import { GENERATED_MEMBERS } from './generatedMembers.js';
 
 // 手写别名表：一个头像对应多个叫法。这里优先级高于脚本自动生成的结果。
 const MANUAL_MEMBERS = {
+  艾特: {
+    backgroundImage: '/memberBG/@@@.jpg',
+  },
+
+  三艾特: {
+    backgroundImage: '/memberBG/@@@.jpg',
+  },
+
+  艾特艾特艾特: {
+    backgroundImage: '/memberBG/@@@.jpg',
+  },
+
+  emerald: {
+    backgroundImage: '/memberBG/Emerald.jpg',
+  },
+
+  e: {
+    backgroundImage: '/memberBG/Emerald.jpg',
+  },
+
+  e姐: {
+    backgroundImage: '/memberBG/Emerald.jpg',
+  },
+
   芋泥猫头: {
     backgroundImage: '/memberBG/芋泥猫头.jpg',
   },
